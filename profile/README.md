@@ -11,6 +11,7 @@ This organization hosts the internal software tools that support the association
 | Repository | Description | Status |
 | :--- | :--- | :--- |
 | **SPFL-tool** | Desktop application for preparing members' photos for publication. | ✅ Active |
+| **SPFL-tagger** | Command-line tool for automating photo watermarking, copyright signing, and multi-channel export. | ✅ Active |
 | **SPFL-gdrive-report** | Reporting and auditing automation for the association's photo archive. | ✅ Active |
 | **SPFL-app** | Experimental web application for photo management. | 🧪 Experimental – not ready for use |
 
