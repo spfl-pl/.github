@@ -27,6 +27,15 @@ The repositories are private. Setup instructions, usage, and technical documenta
 
 ## 🤝 Contribution Workflow
 
+### Reporting Bugs & Proposing Ideas
+
+If you spot a bug or have an idea for a new feature or improvement, please open a **GitHub Issue** in the respective project repository:
+
+- Issues serve as the shared **backlog** for all contributors working on the project.
+- They also provide a central place for **discussion** with the reporter (for example, if additional details or clarifications are needed before implementation).
+
+### Working on Code
+
 1. Clone the repository you want to work on:
    ```bash
    git clone git@github.com:spfl-pl/<repo-name>.git
